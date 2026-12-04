@@ -1,0 +1,52 @@
+[
+  {
+    "name": "BUDGET-2026-00005",
+    "budget_against": "Cost Center",
+    "cost_center": "Production - VEM",
+    "company": "Voltara EV Manufacturing Pvt Ltd",
+    "fiscal_year": "2026-2027",
+    "monthly_distribution": null,
+    "docstatus": 1,
+    "applicable_on_booking_actual_expenses": 1
+  },
+  {
+    "name": "BUDGET-2026-00004",
+    "budget_against": "Cost Center",
+    "cost_center": "Management - VEM",
+    "company": "Voltara EV Manufacturing Pvt Ltd",
+    "fiscal_year": "2026-2027",
+    "monthly_distribution": null,
+    "docstatus": 1,
+    "applicable_on_booking_actual_expenses": 1
+  },
+  {
+    "name": "BUDGET-2026-00003",
+    "budget_against": "Cost Center",
+    "cost_center": "Purchase - VEM",
+    "company": "Voltara EV Manufacturing Pvt Ltd",
+    "fiscal_year": "2026-2027",
+    "monthly_distribution": null,
+    "docstatus": 1,
+    "applicable_on_booking_actual_expenses": 1
+  },
+  {
+    "name": "BUDGET-2026-00002",
+    "budget_against": "Cost Center",
+    "cost_center": "Marketing - VEM",
+    "company": "Voltara EV Manufacturing Pvt Ltd",
+    "fiscal_year": "2026-2027",
+    "monthly_distribution": null,
+    "docstatus": 1,
+    "applicable_on_booking_actual_expenses": 1
+  },
+  {
+    "name": "BUDGET-2026-00001",
+    "budget_against": "Cost Center",
+    "cost_center": "Sales - VEM",
+    "company": "Voltara EV Manufacturing Pvt Ltd",
+    "fiscal_year": "2026-2027",
+    "monthly_distribution": null,
+    "docstatus": 1,
+    "applicable_on_booking_actual_expenses": 1
+  }
+]

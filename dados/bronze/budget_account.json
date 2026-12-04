@@ -1,0 +1,62 @@
+[
+  {
+    "name": "fr0bfomk1h",
+    "parent": "BUDGET-2026-00005",
+    "account": "Utility Expenses - VEM",
+    "budget_amount": 346048.7
+  },
+  {
+    "name": "fr0ecj3aqd",
+    "parent": "BUDGET-2026-00005",
+    "account": "Depreciation - VEM",
+    "budget_amount": 526794.96
+  },
+  {
+    "name": "fr0mcnmkar",
+    "parent": "BUDGET-2026-00004",
+    "account": "Administrative Expenses - VEM",
+    "budget_amount": 421273.08
+  },
+  {
+    "name": "fr0sul2kif",
+    "parent": "BUDGET-2026-00004",
+    "account": "Legal Expenses - VEM",
+    "budget_amount": 560719.62
+  },
+  {
+    "name": "fr0aj9ial7",
+    "parent": "BUDGET-2026-00003",
+    "account": "Miscellaneous Expenses - VEM",
+    "budget_amount": 554377.17
+  },
+  {
+    "name": "fr0f7ob868",
+    "parent": "BUDGET-2026-00003",
+    "account": "Freight and Forwarding Charges - VEM",
+    "budget_amount": 811825.38
+  },
+  {
+    "name": "fqv73jjlkk",
+    "parent": "BUDGET-2026-00002",
+    "account": "Marketing Expenses - VEM",
+    "budget_amount": 770985.38
+  },
+  {
+    "name": "fqvk5nq35m",
+    "parent": "BUDGET-2026-00002",
+    "account": "Entertainment Expenses - VEM",
+    "budget_amount": 650466.84
+  },
+  {
+    "name": "fqv7qd5u5i",
+    "parent": "BUDGET-2026-00001",
+    "account": "Sales Expenses - VEM",
+    "budget_amount": 370797.89
+  },
+  {
+    "name": "fqvttvo4lm",
+    "parent": "BUDGET-2026-00001",
+    "account": "Commission on Sales - VEM",
+    "budget_amount": 552142.73
+  }
+]
