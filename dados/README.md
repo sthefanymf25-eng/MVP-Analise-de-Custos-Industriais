@@ -2,7 +2,7 @@
 
 Fonte: https://github.com/fafadiatech/demostackkit — cenário evmfg; ERPNext v15: https://github.com/frappe/erpnext. Extração: 03/12/2026. Dados sintéticos.
 
-A versão contém apenas as colunas do dicionário inicial, sem excluir linhas nem alterar valores. O backup integral permanece local. A licença MIT do software DemoStackKit está em https://github.com/fafadiatech/demostackkit/blob/main/LICENSE; não foi localizada disposição específica sobre redistribuição do dataset gerado. ERPNext: GPL-3.0. Verificar condições de redistribuição antes de publicar.
+A versão contém apenas as colunas do dicionário revisado (10 tabelas, 1.214 registros e 107 campos distribuídos entre as tabelas), sem excluir linhas nem alterar valores. O backup integral permanece local. A licença MIT do software DemoStackKit está em https://github.com/fafadiatech/demostackkit/blob/main/LICENSE; não foi localizada disposição específica sobre redistribuição do dataset gerado. ERPNext: GPL-3.0. Verificar condições de redistribuição antes de publicar.
 
 | Tabela | Linhas | Colunas originais | Colunas selecionadas | SHA-256 |
 |---|---:|---:|---:|---|
@@ -14,3 +14,5 @@ A versão contém apenas as colunas do dicionário inicial, sem excluir linhas n
 | cost_center | 7 | 20 | 7 | 89d19371a8c42f7415de004cc1cfceafc6ec860f10f507f2dafcb21dc474f360 |
 | budget | 5 | 28 | 8 | 173442d1b12231e570a26bb69bb11a1aad3f8172c99fda3683ae67aa517deff3 |
 | budget_account | 10 | 12 | 4 | d4969c3c8a7ae4c977d2431e54dc211a470fbbec3d33ea9bcaa3097468636389 |
+| work_order_item | 530 | 26 | 9 | bdf7bdb639e2e196a168277c5780dfa9e06de741ce36d0dc8171a750adcaef30 |
+| item | 48 | 80 | 6 | 50498f9452c9b8129bebd4bb980826d75ab864141df6161f4bba65e1a189527d |
