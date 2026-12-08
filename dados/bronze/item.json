@@ -1,0 +1,386 @@
+[
+  {
+    "name": "EV-CAR-SUV",
+    "item_code": "EV-CAR-SUV",
+    "item_name": "Voltara SUV EV",
+    "item_group": "Electric Cars",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-CAR-SEDAN",
+    "item_code": "EV-CAR-SEDAN",
+    "item_name": "Voltara Sedan EV",
+    "item_group": "Electric Cars",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BRAKE-DISC",
+    "item_code": "MAT-BRAKE-DISC",
+    "item_name": "Disc Brake Assembly",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-CAR-HATCH",
+    "item_code": "EV-CAR-HATCH",
+    "item_name": "Voltara Hatchback EV",
+    "item_group": "Electric Cars",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-BIKE-SPORT",
+    "item_code": "EV-BIKE-SPORT",
+    "item_name": "Voltara Sport E-Bike",
+    "item_group": "Electric Bikes",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-BIKE-CITY",
+    "item_code": "EV-BIKE-CITY",
+    "item_name": "Voltara City Commuter E-Bike",
+    "item_group": "Electric Bikes",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-BIKE-CARGO",
+    "item_code": "EV-BIKE-CARGO",
+    "item_name": "Voltara Cargo E-Bike",
+    "item_group": "Electric Bikes",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "SA-MOTORDRIVE-01",
+    "item_code": "SA-MOTORDRIVE-01",
+    "item_name": "Motor Drive Sub-Assembly",
+    "item_group": "Motor Drive Sub-Assemblies",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "SA-BATTPACK-01",
+    "item_code": "SA-BATTPACK-01",
+    "item_name": "Battery Pack Module",
+    "item_group": "Battery Pack Modules",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-TYRE-CAR",
+    "item_code": "MAT-TYRE-CAR",
+    "item_name": "Car Tyre Set",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-TYRE-BIKE",
+    "item_code": "MAT-TYRE-BIKE",
+    "item_name": "Bike Tyre Set",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-THERMAL",
+    "item_code": "MAT-THERMAL",
+    "item_name": "Thermal Interface Pad 100mm",
+    "item_group": "Battery Components",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-SUSP-CAR",
+    "item_code": "MAT-SUSP-CAR",
+    "item_name": "Front Suspension Kit Car",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-SEALANT",
+    "item_code": "MAT-SEALANT",
+    "item_name": "Automotive Sealant 310ml",
+    "item_group": "Manufacturing Supplies",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-PKG-WRAP",
+    "item_code": "MAT-PKG-WRAP",
+    "item_name": "Stretch Wrap Film Roll",
+    "item_group": "Packaging",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-PKG-CRATE-M",
+    "item_code": "MAT-PKG-CRATE-M",
+    "item_name": "Wooden Crate Medium",
+    "item_group": "Packaging",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-PKG-CRATE-L",
+    "item_code": "MAT-PKG-CRATE-L",
+    "item_name": "Heavy Duty Wooden Crate Large",
+    "item_group": "Packaging",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-MOTOR-CAR",
+    "item_code": "MAT-MOTOR-CAR",
+    "item_name": "PMSM Traction Motor 60kW",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-MOTOR-BIKE",
+    "item_code": "MAT-MOTOR-BIKE",
+    "item_name": "BLDC Hub Motor 3kW",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-LICELL-21700",
+    "item_code": "MAT-LICELL-21700",
+    "item_name": "Li-Ion Cell 21700 3.6V",
+    "item_group": "Battery Components",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-LICELL-18650",
+    "item_code": "MAT-LICELL-18650",
+    "item_name": "Li-Ion Cell 18650 3.6V",
+    "item_group": "Battery Components",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-HARNESS-CAR",
+    "item_code": "MAT-HARNESS-CAR",
+    "item_name": "Automotive Wiring Harness Car",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-HARNESS-BIKE",
+    "item_code": "MAT-HARNESS-BIKE",
+    "item_name": "Wiring Harness Two-Wheeler",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-HANDLE-BIKE",
+    "item_code": "MAT-HANDLE-BIKE",
+    "item_name": "Handlebar and Stem Assembly",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-FUSE-HV",
+    "item_code": "MAT-FUSE-HV",
+    "item_name": "High-Voltage Fuse 250A",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-FRAME-CAR",
+    "item_code": "MAT-FRAME-CAR",
+    "item_name": "Steel Monocoque Frame Car",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-FRAME-BIKE",
+    "item_code": "MAT-FRAME-BIKE",
+    "item_name": "Aluminium Alloy Bike Frame",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-DISC-ROTOR",
+    "item_code": "MAT-DISC-ROTOR",
+    "item_name": "Brake Disc Rotor",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-DCDC",
+    "item_code": "MAT-DCDC",
+    "item_name": "DC-DC Converter 12V 20A",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-CTRL-LV",
+    "item_code": "MAT-CTRL-LV",
+    "item_name": "BLDC Motor Controller 5kW",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-CTRL-HV",
+    "item_code": "MAT-CTRL-HV",
+    "item_name": "High-Power Motor Controller 80kW",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-CONTACTOR",
+    "item_code": "MAT-CONTACTOR",
+    "item_name": "High-Voltage Contactor 200A",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-CLUSTER",
+    "item_code": "MAT-CLUSTER",
+    "item_name": "Instrument Cluster Display 7 inch",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-CHARGEPORT",
+    "item_code": "MAT-CHARGEPORT",
+    "item_name": "CCS2 Charging Port Assembly",
+    "item_group": "Electrical & Electronics",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BUSBAR",
+    "item_code": "MAT-BUSBAR",
+    "item_name": "Copper Busbar Strip",
+    "item_group": "Battery Components",
+    "stock_uom": "Meter",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BRAKE-PAD",
+    "item_code": "MAT-BRAKE-PAD",
+    "item_name": "Brake Pad Set",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BODY-CAR",
+    "item_code": "MAT-BODY-CAR",
+    "item_name": "Body Panel Set Car",
+    "item_group": "Structural & Body",
+    "stock_uom": "Set",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BMS-LV",
+    "item_code": "MAT-BMS-LV",
+    "item_name": "Low-Voltage BMS 60A 7S",
+    "item_group": "Battery Components",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BMS-HV",
+    "item_code": "MAT-BMS-HV",
+    "item_name": "High-Voltage BMS 200A 16S",
+    "item_group": "Battery Components",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-AXLE-REAR",
+    "item_code": "MAT-AXLE-REAR",
+    "item_name": "Rear Axle Assembly",
+    "item_group": "Structural & Body",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-CAR-SUV-SVC",
+    "item_code": "EV-CAR-SUV-SVC",
+    "item_name": "Subcontracted Service - Voltara SUV EV",
+    "item_group": "Services",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "EV-CAR-SEDAN-SVC",
+    "item_code": "EV-CAR-SEDAN-SVC",
+    "item_name": "Subcontracted Service - Voltara Sedan EV",
+    "item_group": "Services",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-BRAKE-DISC-SVC",
+    "item_code": "MAT-BRAKE-DISC-SVC",
+    "item_name": "Subcontracted Service - Disc Brake Assembly",
+    "item_group": "Services",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "MAT-WELD-WIRE",
+    "item_code": "MAT-WELD-WIRE",
+    "item_name": "MIG Welding Wire 15kg Spool",
+    "item_group": "Manufacturing Supplies",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "AST-Welding Robot",
+    "item_code": "AST-Welding Robot",
+    "item_name": "Welding Robot",
+    "item_group": "Fixed Assets",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "AST-Forklift",
+    "item_code": "AST-Forklift",
+    "item_name": "Forklift",
+    "item_group": "Fixed Assets",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "AST-Delivery Truck",
+    "item_code": "AST-Delivery Truck",
+    "item_name": "Delivery Truck",
+    "item_group": "Fixed Assets",
+    "stock_uom": "Nos",
+    "disabled": 0
+  },
+  {
+    "name": "AST-Assembly Line",
+    "item_code": "AST-Assembly Line",
+    "item_name": "Assembly Line",
+    "item_group": "Fixed Assets",
+    "stock_uom": "Nos",
+    "disabled": 0
+  }
+]
